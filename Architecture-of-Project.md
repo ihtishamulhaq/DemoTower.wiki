@@ -1,5 +1,5 @@
 Following is the hierarchy of our system Architecture.
-**1 : Data Layer Folder **
+1 : Data Layer Folder 
 It will contain three main libraries.
 1.1 : Domain Layer
 In domain layer we import our database, we will use database first approach.
